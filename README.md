@@ -12,7 +12,8 @@ A structured, fundamentals-first 36-week Applied AI Engineering programme.
 1. [Complete curriculum and master roadmap](ROADMAP.md)
 2. [Learning progress tracker](PROGRESS.md)
 3. [Week 1, Day 1 — AI Engineering Foundations](00-foundations/week-01/day-01-ai-engineering.md)
-4. [Research paper reading index](research-papers/README.md)
+4. [Week 1, Day 2 — Python for AI Engineering](00-foundations/week-01/day-02-python-for-ai-engineering.md)
+5. [Research paper reading index](research-papers/README.md)
 
 ## Learning workflow
 Each lesson includes objectives, explanatory notes, architecture diagrams, real-world examples, free references, practical exercises and an assessment. Lesson completion is recorded after discussion and review; watching a video alone does not complete a topic.
@@ -33,6 +34,7 @@ A recurring project thread is an **Enterprise Distributed Systems Troubleshootin
 08-mcp/
 09-production-ai/
 10-advanced-ai/
+exercises/            Runnable lesson labs
 projects/             Practical implementations
 research-papers/      Paper notes and reading checklist
 ROADMAP.md            Full curriculum
