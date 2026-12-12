@@ -10,7 +10,8 @@
 | Current stage | Stage 1 — Foundations |
 | Current module | Module 0 — Engineering environment and Python |
 | Last completed lesson | Week 1, Day 1 — AI Engineering Foundations |
-| Next lesson | Week 1, Day 2 — Python for AI Engineering |
+| Current lesson | Week 1, Day 2 — Python for AI Engineering |
+| Next milestone | Complete Day 2 exercises and assessment review |
 | Overall status | In progress |
 
 ## Lesson tracker
@@ -18,10 +19,10 @@
 | Week | Lesson | Status | Notes |
 |---:|---|---|---|
 | 1 | Day 1 — AI Engineering Foundations | Complete | Quiz 5/5; exercises and reinforcement review completed |
-| 1 | Day 2 — Python for AI Engineering | Not started | Next lesson |
-| 1 | Day 3 — Python collections and data handling | Not started | |
+| 1 | Day 2 — Python for AI Engineering | Published / in progress | Lesson and runnable async lab published; learner practice/review pending |
+| 1 | Day 3 — Python collections and data handling | Not started | Planned next |
 | 1 | Day 4 — Functions, typing and Python internals | Not started | |
-| 1 | Day 5 — Async programming | Not started | |
+| 1 | Day 5 — Async programming | Not started | Deeper async lesson and practice |
 | 1 | Day 6 — Python environment and API mini-lab | Not started | |
 | 1 | Day 7 — Revision and assessment | Not started | |
 
@@ -32,7 +33,18 @@
 - RAG: Correctly described offline ingestion, query embeddings, vector retrieval and context injection. Clarified that RAG retrieves text chunks plus relevant metadata; embeddings are not normally decoded back into original text.
 - Reliability: Correctly chose a qualified answer when evidence is insufficient.
 - System design: Correctly proposed asynchronous processing, durable job state and result caching. Refined duplicate handling to return the existing job/job ID where appropriate, using idempotency.
-- Key next concepts: embedding and retrieval internals, LangGraph/agent orchestration, evidence validation and evaluation.
+
+## Day 2 learning targets
+
+- Explain Python's role in the AI engineering stack.
+- Understand names, object references, mutability and copying.
+- Select collections for common API/application data.
+- Distinguish type hints, dataclasses and runtime validation.
+- Explain synchronous vs asynchronous execution, concurrency vs parallelism and event-loop scheduling.
+- Run and modify the concurrent mock LLM lab.
+- Complete the knowledge assessment.
+
+**Day 2 status:** Published; waiting for learner implementation and review.
 
 ## Module tracker
 
